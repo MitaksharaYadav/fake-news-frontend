@@ -1,0 +1,84 @@
+:root {
+  --color-bg: #fffdf8;
+  --color-text: #2d545e;
+  --color-primary: #2d545e;
+  --color-orange: #f79540;
+  --color-yellow: #f9d923;
+}
+
+/* Dark theme variables */
+[data-theme='dark'] {
+  --color-bg: #0f1720;
+  --color-text: #e6eef6;
+  --color-primary: #07202a;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: url("./assets/newspaper-bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #222;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Dark Mode */
+body.dark {
+  background-color: #121212;
+  color: #f1f1f1;
+  background-blend-mode: multiply;
+}
+
+/* Card style */
+.container {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  max-width: 700px;
+  margin: 3rem auto;
+  transition: background 0.4s ease;
+}
+
+body.dark .container {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* Button */
+button {
+  background-color: #2d545e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+button:hover {
+  opacity: 0.8;
+}
+
+/* Mascot animation */
+.mascot {
+  text-align: center;
+  margin-top: 20px;
+}
+.mascot img {
+  width: 120px;
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}

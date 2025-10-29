@@ -1,0 +1,17 @@
+{
+  "en": {
+    "title": "Detect Fake News Instantly",
+    "subtitle": "Paste any news article or URL below to check its authenticity.",
+    "placeholder": "Paste article text or URL...",
+    "button": "Check News",
+    "noHistory": "No previous checks."
+  },
+  "hi": {
+    "title": "फ़ेक न्यूज़ का पता लगाएँ",
+    "subtitle": "नीचे कोई भी समाचार लेख या लिंक पेस्ट करें और उसकी सत्यता जांचें।",
+    "placeholder": "यहां लेख का पाठ या लिंक पेस्ट करें...",
+    "button": "समाचार जांचें",
+    "noHistory": "कोई पिछला परिणाम नहीं।"
+  }
+}
+
